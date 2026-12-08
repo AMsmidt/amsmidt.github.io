@@ -1,0 +1,154 @@
+{
+  "navigation": {
+    "services": "Ydelser",
+    "emergency": "Døgnservice",
+    "about": "Om os",
+    "contact": "Kontakt",
+    "language": "Sprog",
+    "employeeLogin": "Medarbejderlogin"
+  },
+  "hero": {
+    "eyebrow": "AUTORISERET VVS-INSTALLATØR",
+    "titleFirst": "VVS med",
+    "titleEmphasis": "faglighed.",
+    "lead": "Tonny Sletskov VVS hjælper private, erhverv, boligforeninger og offentlige institutioner med VVS, energi og blikkenslagerarbejde.",
+    "offer": "Få et uforpligtende tilbud",
+    "authorized": "Autoriseret VVS",
+    "aroundTheClock": "Døgnservice",
+    "since": "Siden 2005"
+  },
+  "services": {
+    "eyebrow": "VORES FAGOMRÅDER",
+    "titleFirst": "VVS, varme og blik",
+    "titleSecond": "– gjort enkelt.",
+    "intro": "Vi udfører både nybyggeri samt reparations- og vedligeholdelsesarbejde – småt og stort.",
+    "contact": "Kontakt os",
+    "customers": {
+      "private": "Private",
+      "business": "Erhverv",
+      "housing": "Boligforeninger",
+      "public": "Offentlige institutioner",
+      "insurance": "Forsikringsselskaber"
+    },
+    "items": {
+      "plumbing": {
+        "title": "VVS-arbejde",
+        "text": "Alle typer VVS-opgaver – fra små reparationer til nybyggeri og større installationer."
+      },
+      "sheetMetal": {
+        "title": "Blikkenslagerarbejde",
+        "text": "Reparation og nyetablering i zink og kobber – bl.a. tagrender, nedløb, skotrender og inddækninger."
+      },
+      "heatPumps": {
+        "title": "Varmepumper",
+        "text": "Rådgivning og løsninger, der kan give lavere varmeforbrug og et bedre indeklima."
+      },
+      "geothermal": {
+        "title": "Jordvarme",
+        "text": "Energi- og miljørigtige jordvarmeanlæg samt serviceaftaler og årlige eftersyn."
+      }
+    }
+  },
+  "emergency": {
+    "eyebrow": "DØGNSERVICE",
+    "title": "Problemer med vand, rør eller varme?",
+    "description": "Skader på rør og installationer tager ikke hensyn til normal arbejdstid. Vi står klar til at rykke ud med kort varsel, så skaden ikke udvikler sig og giver unødige udgifter.",
+    "callAnytime": "Ring døgnet rundt",
+    "issues": [
+      "Sprungne rør",
+      "Vandskader",
+      "Frostskader",
+      "Rensning af afløb",
+      "Andre akutte problemer"
+    ]
+  },
+  "about": {
+    "eyebrow": "OM TONNY SLETSKOV VVS",
+    "founded": "virksomheden blev grundlagt",
+    "title": "Erfaring, faglig stolthed og nærhed.",
+    "paragraph1": "Tonny Sletskov VVS ApS startede i juli 2005. I februar 2006 flyttede firmaet til Industrivej 4 i Thorsager, hvor virksomheden har haft base siden.",
+    "paragraph2": "Opgaverne spænder fra traditionelt VVS til alternative energiformer som solvarme og jordvarme samt blikkenslagerarbejde. Lige fra starten har døgnvagten været en service over for kunderne.",
+    "qualities": [
+      "Mange års erfaring",
+      "Kvalitetsbevidst håndværk",
+      "Tæt dialog med kunden",
+      "Døgnservice fra starten"
+    ],
+    "button": "Tal med os"
+  },
+  "energy": {
+    "eyebrow": "ENERGI & VARME",
+    "titleFirst": "Varme, der passer",
+    "titleSecond": "til din bolig.",
+    "description": "Vi rådgiver om varmepumper og jordvarme med udgangspunkt i dine behov. Målet er en effektiv og miljøvenlig løsning, der giver mere for pengene og et godt indeklima.",
+    "link": "Få rådgivning"
+  },
+  "contact": {
+    "eyebrow": "KONTAKT OS",
+    "title": "Har du en opgave?",
+    "intro": "Ring eller skriv til os for en snak om din opgave og et uforpligtende tilbud.",
+    "phone": "Telefon",
+    "address": "Adresse",
+    "hours": "Åbningstider",
+    "openingHoursWeekdays": "Man–tors: 7.30–16.00",
+    "openingHoursFriday": "Fredag: 7.30–13.00",
+    "formTitle": "Send en forespørgsel",
+    "name": "Navn",
+    "namePlaceholder": "Dit navn",
+    "phonePlaceholder": "Dit telefonnummer",
+    "messageLabel": "Hvad kan vi hjælpe med?",
+    "messagePlaceholder": "Beskriv kort din opgave...",
+    "submit": "Send forespørgsel",
+    "success": "Tak! Din forespørgsel er registreret. For en reel formularafsendelse skal formularen kobles til jeres mail eller backend."
+  },
+  "facebook": {
+    "eyebrow": "FØLG MED PÅ FACEBOOK",
+    "title": "Nyt fra Sletskov VVS",
+    "description": "Følg med i hverdagen hos os, og se de nyeste opdateringer fra værkstedet og ude hos kunderne.",
+    "link": "Besøg vores Facebook-side",
+    "latest": "Seneste opslag",
+    "iframeTitle": "Nyeste opslag fra Tonny Sletskov VVS på Facebook"
+  },
+  "cookies": {
+    "title": "Dine privatlivsvalg",
+    "description": "Vi bruger kun nødvendige funktioner som standard. Hvis du accepterer, indlæses Facebook-opslag, og Facebook kan bruge cookies eller lignende teknologier.",
+    "accept": "Accepter Facebook",
+    "reject": "Afvis",
+    "settings": "Indstillinger",
+    "eyebrow": "PRIVATLIV",
+    "settingsTitle": "Cookie- og privatlivsindstillinger",
+    "settingsDescription": "Du kan ændre dit valg når som helst via linket i sidefoden. Nødvendige funktioner er altid aktive.",
+    "facebookTitle": "Facebook-indhold",
+    "facebookDescription": "Tillader indlæsning af Facebooks opslag direkte på denne side. Facebook modtager først en anmodning, når du accepterer.",
+    "optional": "Valgfrit",
+    "saveAccept": "Gem og accepter",
+    "close": "Luk indstillinger",
+    "embedBlocked": "Facebook-opslag er skjult, indtil du accepterer Facebook-indhold.",
+    "changePreferences": "Cookieindstillinger"
+  },
+  "footer": {
+    "company": "TONNY SLETSKOV VVS APS",
+    "copyright": "© 2026 Tonny Sletskov VVS ApS"
+  },
+  "employee": {
+    "eyebrow": "MEDARBEJDERPORTAL",
+    "loading": "Indlæser medarbejderportal...",
+    "setupTitle": "Portalen er næsten klar",
+    "setupDescription": "Tilføj Supabase-projektets URL og anon key i src/environments/environment.ts for at aktivere medarbejderlogin.",
+    "backHome": "Tilbage til forsiden",
+    "signOut": "Log ud",
+    "loginTitle": "Log ind som medarbejder",
+    "loginDescription": "Brug din medarbejderkonto for at få adgang til interne dokumenter.",
+    "email": "E-mail",
+    "password": "Adgangskode",
+    "signIn": "Log ind",
+    "signingIn": "Logger ind...",
+    "welcome": "Velkommen",
+    "welcomeDescription": "Du er logget ind på medarbejderportalen. Her finder du virksomhedens dokumenter.",
+    "libraryEyebrow": "INTERNT BIBLIOTEK",
+    "documentsTitle": "PDF-dokumenter",
+    "emptyDocuments": "Der er endnu ikke lagt PDF-dokumenter i biblioteket.",
+    "documentsError": "Dokumenterne kunne ikke indlæses. Kontrollér bucket og adgangspolitikker i Supabase.",
+    "openDocument": "Åbn PDF"
+  }
+}

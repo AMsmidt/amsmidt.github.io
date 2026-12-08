@@ -1,0 +1,154 @@
+{
+  "navigation": {
+    "services": "Services",
+    "emergency": "24/7 Emergency",
+    "about": "About us",
+    "contact": "Contact",
+    "language": "Language",
+    "employeeLogin": "Employee login"
+  },
+  "hero": {
+    "eyebrow": "AUTHORIZED PLUMBING INSTALLER",
+    "titleFirst": "Plumbing with",
+    "titleEmphasis": "expertise.",
+    "lead": "Tonny Sletskov VVS helps homeowners, businesses, housing associations and public institutions with plumbing, energy and sheet-metal work.",
+    "offer": "Request a no-obligation quote",
+    "authorized": "Authorized plumbing",
+    "aroundTheClock": "24/7 emergency service",
+    "since": "Since 2005"
+  },
+  "services": {
+    "eyebrow": "WHAT WE DO",
+    "titleFirst": "Plumbing, heating and metalwork",
+    "titleSecond": "– made simple.",
+    "intro": "We handle new builds as well as repairs and maintenance – projects of every size.",
+    "contact": "Contact us",
+    "customers": {
+      "private": "Homeowners",
+      "business": "Businesses",
+      "housing": "Housing associations",
+      "public": "Public institutions",
+      "insurance": "Insurance companies"
+    },
+    "items": {
+      "plumbing": {
+        "title": "Plumbing",
+        "text": "All kinds of plumbing work – from small repairs to new builds and major installations."
+      },
+      "sheetMetal": {
+        "title": "Sheet-metal work",
+        "text": "Repair and installation in zinc and copper, including gutters, downpipes, valleys and flashings."
+      },
+      "heatPumps": {
+        "title": "Heat pumps",
+        "text": "Advice and solutions that can reduce heating costs and improve your indoor climate."
+      },
+      "geothermal": {
+        "title": "Geothermal heating",
+        "text": "Energy-efficient geothermal systems, service agreements and annual inspections."
+      }
+    }
+  },
+  "emergency": {
+    "eyebrow": "24/7 EMERGENCY SERVICE",
+    "title": "Problems with water, pipes or heating?",
+    "description": "Pipe and installation damage does not keep to business hours. We are ready to respond at short notice to prevent further damage and unnecessary costs.",
+    "callAnytime": "Call us anytime",
+    "issues": [
+      "Burst pipes",
+      "Water damage",
+      "Freeze damage",
+      "Blocked drains",
+      "Other urgent problems"
+    ]
+  },
+  "about": {
+    "eyebrow": "ABOUT TONNY SLETSKOV VVS",
+    "founded": "the company was founded",
+    "title": "Experience, craftsmanship and a personal touch.",
+    "paragraph1": "Tonny Sletskov VVS ApS was founded in July 2005. In February 2006, the company moved to Industrivej 4 in Thorsager, where it has been based ever since.",
+    "paragraph2": "Our work ranges from traditional plumbing to renewable energy solutions such as solar and geothermal heating, as well as sheet-metal work. Our 24/7 emergency service has been there for our customers from the very beginning.",
+    "qualities": [
+      "Many years of experience",
+      "Quality craftsmanship",
+      "Close communication with customers",
+      "24/7 service from the start"
+    ],
+    "button": "Talk to us"
+  },
+  "energy": {
+    "eyebrow": "ENERGY & HEATING",
+    "titleFirst": "Heating that suits",
+    "titleSecond": "your home.",
+    "description": "We advise on heat pumps and geothermal heating based on your needs. Our goal is an efficient, environmentally friendly solution that delivers value for money and a comfortable indoor climate.",
+    "link": "Get expert advice"
+  },
+  "contact": {
+    "eyebrow": "CONTACT US",
+    "title": "Have a project in mind?",
+    "intro": "Call or write to us to discuss your project and get a no-obligation quote.",
+    "phone": "Phone",
+    "address": "Address",
+    "hours": "Opening hours",
+    "openingHoursWeekdays": "Mon–Thu: 7:30 am–4:00 pm",
+    "openingHoursFriday": "Fri: 7:30 am–1:00 pm",
+    "formTitle": "Send an enquiry",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "phonePlaceholder": "Your phone number",
+    "messageLabel": "How can we help?",
+    "messagePlaceholder": "Briefly describe your project...",
+    "submit": "Send enquiry",
+    "success": "Thank you! Your enquiry has been registered. To actually send it, the form needs to be connected to your email or backend."
+  },
+  "facebook": {
+    "eyebrow": "FOLLOW US ON FACEBOOK",
+    "title": "News from Sletskov VVS",
+    "description": "Follow our day-to-day work and see the latest updates from our workshop and customer sites.",
+    "link": "Visit our Facebook page",
+    "latest": "Latest posts",
+    "iframeTitle": "Latest posts from Tonny Sletskov VVS on Facebook"
+  },
+  "cookies": {
+    "title": "Your privacy choices",
+    "description": "Only necessary features are enabled by default. If you accept, Facebook posts will load and Facebook may use cookies or similar technologies.",
+    "accept": "Accept Facebook",
+    "reject": "Reject",
+    "settings": "Settings",
+    "eyebrow": "PRIVACY",
+    "settingsTitle": "Cookie and privacy settings",
+    "settingsDescription": "You can change your choice at any time using the link in the footer. Necessary features are always active.",
+    "facebookTitle": "Facebook content",
+    "facebookDescription": "Allows Facebook posts to load directly on this page. Facebook is only contacted after you accept.",
+    "optional": "Optional",
+    "saveAccept": "Save and accept",
+    "close": "Close settings",
+    "embedBlocked": "Facebook posts are hidden until you accept Facebook content.",
+    "changePreferences": "Cookie settings"
+  },
+  "footer": {
+    "company": "TONNY SLETSKOV VVS APS",
+    "copyright": "© 2026 Tonny Sletskov VVS ApS"
+  },
+  "employee": {
+    "eyebrow": "EMPLOYEE PORTAL",
+    "loading": "Loading employee portal...",
+    "setupTitle": "The portal is almost ready",
+    "setupDescription": "Add your Supabase project URL and anon key in src/environments/environment.ts to enable employee login.",
+    "backHome": "Back to home",
+    "signOut": "Sign out",
+    "loginTitle": "Employee sign in",
+    "loginDescription": "Use your employee account to access internal documents.",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "welcome": "Welcome",
+    "welcomeDescription": "You are signed in to the employee portal. Company documents are available here.",
+    "libraryEyebrow": "INTERNAL LIBRARY",
+    "documentsTitle": "PDF documents",
+    "emptyDocuments": "No PDF documents have been added to the library yet.",
+    "documentsError": "Documents could not be loaded. Check the Supabase bucket and access policies.",
+    "openDocument": "Open PDF"
+  }
+}
